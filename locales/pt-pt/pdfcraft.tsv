@@ -53,8 +53,8 @@
 	Annotations, form fill-in, and digital signatures	Anotações, preenchimento de formulário e assinaturas digitais
 	Any except extracting pages	Qualquer uma, exceto extrair páginas
 	Anyone opening the document will need this password. It's applied when you save.	Qualquer pessoa que abra o documento precisará desta palavra-passe. É aplicada ao guardar.
-	Appear behind page	Exibir atrás da página
-	Appear on top of page	Exibir sobre a página
+	Appear behind page	Aparecer atrás da página
+	Appear on top of page	Aparecer sobre a página
 	Appearance mode	Modo de aparência
 	Appearance settings…	Definições de aparência…
 	Applies to 1 page	Aplica-se a 1 página
@@ -92,8 +92,8 @@
 	Calibrate from two points	Calibrar a partir de dois pontos
 	Cancel drawing	Cancelar o desenho
 	Case-sensitive	Diferenciar maiúsculas de minúsculas
-	Center	Centralizar
-	Centre	Centralizar
+	Center	Centrar
+	Centre	Centrar
 	Certify	Certificar
 	Change the colour of line art as well as text	Alterar também a cor dos traços, além do texto
 	Change {what}	Alterar {what}
@@ -147,7 +147,7 @@
 	Configure New Digital ID	Configurar novo ID digital
 	Confirm Password	Confirmar palavra-passe
 	Conformance level:	Nível de conformidade:
-	Continuous scrolling	Rolagem contínua
+	Continuous scrolling	Deslocamento contínuo
 	Convert colours	Converter cores
 	Convert to	Converter para
 	Copy comment	Copiar comentário
@@ -158,8 +158,8 @@
 	Create a new Digital ID (self-signed, saved to a password-protected file)	Criar um novo ID digital (autoassinado, guardado num ficheiro protegido por palavra-passe)
 	Create Custom Stamp	Criar carimbo personalizado
 	Create custom stamp…	Criar carimbo personalizado…
-	Create Link	Criar link
-	Create Link…	Criar link…
+	Create Link	Criar ligação
+	Create Link…	Criar ligação…
 	Create PDF comment summary…	Criar resumo de comentários em PDF…
 	Create {what}	Criar {what}
 	Crop (% trimmed from each side)	Recortar (% aparado de cada lado)
@@ -201,7 +201,7 @@
 	Drag a field to move it, or select it and press {up} or {down}.	Arraste um campo para movê-lo, ou selecione-o e pressione {up} ou {down}.
 	Drag the selection to move it. Esc clears the selection.	Arraste a seleção para movê-la. Esc limpa a seleção.
 	Draw freehand	Desenho livre
-	Draw your {what} below.	Desenhe seu(sua) {what} abaixo.
+	Draw your {what} below.	Desenhe o seu(a sua) {what} abaixo.
 	Drawing scale	Escala de desenho
 	Duplicate pages	Duplicar páginas
 	E-Sign	Assinatura eletrónica
@@ -283,9 +283,9 @@
 	Flip horizontal	Inverter horizontalmente
 	Flip vertical	Inverter verticalmente
 	Folders	Pastas
-	Font colour:	Cor da fonte:
-	Font size 0 uses automatic sizing.	O tamanho de fonte 0 ativa o ajuste automático.
-	Font size:	Tamanho da fonte:
+	Font colour:	Cor do tipo de letra:
+	Font size 0 uses automatic sizing.	O tamanho do tipo de letra 0 ativa o ajuste automático.
+	Font size:	Tamanho do tipo de letra:
 	For page sizes and margins.	Para tamanhos de página e margens.
 	Form fields are flattened: their values stay visible. Saving rewrites the whole file.	Os campos de formulário são nivelados: os seus valores permanecem visíveis. Guardar regrava todo o ficheiro.
 	Form fill-in and digital signatures	Preenchimento de formulário e assinaturas digitais
@@ -319,7 +319,7 @@
 	Insert pages from a file after the selection…	Inserir páginas de um ficheiro após a seleção…
 	Insert pages from a file…	Inserir páginas de um ficheiro…
 	Inserting, deleting, and rotating pages	Inserção, eliminação e rotação de páginas
-	Installed fonts…	Fontes instaladas…
+	Installed fonts…	Tipos de letra instalados…
 	Interface size	Tamanho da interface
 	Intersections	Interseções
 	Invisible Rectangle	Retângulo invisível
@@ -331,7 +331,7 @@
 	Items marked Ready work today.	Os itens marcados como Pronto já funcionam hoje.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	O seu script também lê campos cujos nomes constrói durante a execução, pelo que essas leituras não podem ser verificadas.
 	Join our Discord	Entrar no nosso Discord
-	Keep source fonts	Manter fontes originais
+	Keep source fonts	Manter os tipos de letra originais
 	Keep tool selected	Manter ferramenta selecionada
 	Keep tool selected: on	Manter ferramenta selecionada: ativado
 	Key Algorithm	Algoritmo de chave
@@ -351,13 +351,13 @@
 	Line Thickness:	Espessura da linha:
 	Line weight	Espessura da linha
 	Lines drawn inside Type 3 glyphs and tiling patterns; off by default.	Linhas desenhadas dentro de glifos Type 3 e padrões de mosaico; desativado por predefinição.
-	Link Action	Ação do link
-	Link Appearance	Aparência do link
-	Link Properties	Propriedades do link
-	Link Type:	Tipo de link:
-	Link URL	URL do link
+	Link Action	Ação da ligação
+	Link Appearance	Aparência da ligação
+	Link Properties	Propriedades da ligação
+	Link Type:	Tipo de ligação:
+	Link URL	URL da ligação
 	Links on page	Ligações na página
-	Load font…	Carregar fonte…
+	Load font…	Carregar tipo de letra…
 	Lock into the page when saving	Fixar na página ao guardar
 	Looking for PDFs…	A procurar PDFs…
 	Loop	Ciclo
@@ -413,7 +413,7 @@
 	No matches to replace	Nenhuma correspondência para substituir
 	No matches.	Nenhuma correspondência.
 	No matching tools	Nenhuma ferramenta correspondente
-	No openly licensed document fonts found. Load a font file.	Nenhuma fonte com licença aberta encontrada. Carregue um ficheiro de fonte.
+	No openly licensed document fonts found. Load a font file.	Nenhum tipo de letra de documento com licença aberta encontrado. Carregue um ficheiro de tipo de letra.
 	No order can fix a loop. Change one of the formulas.	Nenhuma ordem corrige um ciclo. Altere uma das fórmulas.
 	No PDFs in this folder yet	Ainda não há PDFs nesta pasta
 	No photo chosen	Nenhuma foto escolhida
@@ -427,8 +427,8 @@
 	Not present	Não presente
 	Not replaced: {why}	Não substituído: {why}
 	Nothing replaced	Nada foi substituído
-	Nothing to redo	Nada a refazer
-	Nothing to undo	Nada a desfazer
+	Nothing to redo	Nada para refazer
+	Nothing to undo	Nada para anular
 	Numbered list	Lista numerada
 	of the following fields:	dos seguintes campos:
 	of {name}	de {name}
@@ -494,7 +494,7 @@
 	PDF or image	PDF ou imagem
 	Permissions password	Palavra-passe de permissões
 	Permitted actions after certifying	Ações permitidas após a certificação
-	Pick a tool in the quick bar, or type above.	Escolha uma ferramenta na barra rápida ou digite acima.
+	Pick a tool in the quick bar, or type above.	Escolha uma ferramenta na barra rápida ou escreva acima.
 	Pictures cover pages {pages} (scans?), so the background won't show there.	Imagens cobrem as páginas {pages} (digitalizações?), pelo que o fundo não aparecerá nelas.
 	Pictures too	Imagens também
 	Pin a folder to Home	Fixar uma pasta no Início
@@ -661,8 +661,8 @@
 	Standard Business	Negócios padrão
 	Start page number	Número da página inicial
 	Strength: {s}	Força: {s}
-	Subscript	Subscrito
-	Superscript	Sobrescrito
+	Subscript	Inferior à linha
+	Superscript	Superior à linha
 	Switch to two-page view first to show the cover page	Mude primeiro para a vista de duas páginas para mostrar a página de capa
 	Tab order: move a field with its arrows.	Ordem de tabulação: mova um campo com as respetivas setas.
 	Tag type	Tipo de etiqueta
@@ -738,7 +738,7 @@
 	Try the form as people filling it in will see it	Experimente o formulário tal como as pessoas que o preenchem o verão
 	Two-page view	Vista de duas páginas
 	Type 3 font glyphs	Glifos de tipos de letra Type 3
-	Type text	Digitar texto
+	Type text	Escrever texto
 	Type the web address.	Introduza o endereço Web.
 	Type your {what}.	Introduza o seu {what}.
 	Unchecked reads	Leituras não verificadas
@@ -793,7 +793,7 @@
 	{field} reads {fields}	{field} lê {fields}
 	{kind} field	campo {kind}
 	{kind} Properties	Propriedades de {kind}
-	{kind} — click to show it on the page	{kind} — clique para exibir na página
+	{kind} — click to show it on the page	{kind} — clique para mostrar na página
 	{k} skipped: {why}	{k} ignoradas: {why}
 	{month} {day}, {y}	{day} de {month} de {y}
 	{month} {y}	{month} de {y}
@@ -815,7 +815,7 @@
 	{verb} Background	{verb} plano de fundo
 	{verb} Header and Footer	{verb} cabeçalho e rodapé
 	{verb} Watermark	{verb} marca de água
-	{who} in this document wants to open this address in your browser:	{who} neste documento deseja abrir este endereço em seu navegador:
+	{who} in this document wants to open this address in your browser:	{who} neste documento deseja abrir este endereço no seu navegador:
 	{who} in this document wants to open your email app with this address:	{who} neste documento pretende abrir a sua aplicação de e-mail com este endereço:
 	{why} ({n})	{why} ({n})
 	“{name}” has security restrictions. Enter its permissions password to lift them.	“{name}” tem restrições de segurança. Introduza a palavra-passe de permissões para as remover.
