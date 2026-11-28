@@ -46,7 +46,7 @@
 	After:	Depois:
 	Album theme	Tema do álbum
 	Align Cell Text	Alinhar texto da célula
-	All caps	Todas em maiúsculas
+	All caps	Tudo em maiúsculas
 	ALL pictures black and white	TODAS as imagens a preto e branco
 	Alt Text	Texto alternativo
 	Alt text	Texto alternativo
@@ -77,8 +77,8 @@
 	Back	Voltar
 	Back (Esc)	Voltar (Esc)
 	Background\nStyles	Estilos de\nfundo
-	Banded Columns	Colunas faixadas
-	Banded Rows	Linhas faixadas
+	Banded Columns	Colunas alternadas
+	Banded Rows	Linhas alternadas
 	Blank Presentation	Apresentação em branco
 	Body:	Corpo:
 	Bring\nForward	Trazer para a\nfrente
@@ -87,11 +87,11 @@
 	Bullets and Numbering	Marcas e numeração
 	Bullets and Numbering…	Marcas e numeração…
 	Camera capture is not available yet	A captura pela câmara ainda não está disponível
-	Capitalize first letter of sentences	Colocar a primeira letra das frases em maiúscula
-	Capitalize names of days	Colocar os nomes dos dias em maiúscula
+	Capitalize first letter of sentences	Primeira letra das frases em maiúscula
+	Capitalize names of days	Nomes dos dias em maiúscula
 	Caps	Maiúsculas
 	Captions under pictures	Legendas por baixo das imagens
-	Cell Margins	Margens da célula
+	Cell Margins	Margens das células
 	Change Chart Type	Alterar tipo de gráfico
 	Change Colors	Alterar cores
 	Change File Type	Alterar tipo de ficheiro
@@ -101,7 +101,7 @@
 	Change Shape	Alterar forma
 	Change Spelling	Alterar ortografia
 	Change to:	Alterar para:
-	Character Spacing	Espaçamento entre carateres
+	Character Spacing	Espaçamento entre caracteres
 	Chart	Gráfico
 	Chart cell	Célula do gráfico
 	Chart Data	Dados do gráfico
@@ -136,7 +136,7 @@
 	Convert to Text	Converter em texto
 	Copy path	Copiar caminho
 	Correct accidental use of cAPS LOCK key	Corrigir a utilização acidental da tecla CAPS LOCK
-	Correct TWo INitial CApitals	Corrigir DUas MAiúsculas INiciais
+	Correct TWo INitial CApitals	Corrigir DUas INiciais MAiúsculas
 	Corrections	Correções
 	Create a PDF Document	Criar um documento PDF
 	Create Handouts	Criar folhetos
@@ -178,19 +178,19 @@
 	Delete Slide	Eliminar diapositivo
 	Delete Table	Eliminar tabela
 	Delete Text	Eliminar texto
-	Demote	Rebaixar nível
+	Demote	Despromover
 	Design	Design
 	Design\nIdeas	Ideias de\ndesign
 	Display drawing guides on screen	Mostrar guias de desenho no ecrã
 	Display grid on screen	Mostrar grelha no ecrã
-	Distribute Columns	Distribuir colunas
+	Distribute Columns	Distribuir colunas uniformemente
 	Distribute Horizontally	Distribuir horizontalmente
-	Distribute Rows	Distribuir linhas
+	Distribute Rows	Distribuir linhas uniformemente
 	Distribute Vertically	Distribuir verticalmente
 	Distributed	Distribuído
 	Do not check spelling or grammar	Não verificar ortografia nem gramática
 	Don't show on title slide	Não mostrar no diapositivo de título
-	Double	Duplo
+	Double	Dupla
 	Draw Table	Desenhar tabela
 	Duplicate Selected Slides	Duplicar diapositivos selecionados
 	Duplicate Slide	Duplicar diapositivo
@@ -246,7 +246,7 @@
 	From\nCurrent Slide	Do\ndiapositivo atual
 	Go to	Ir para
 	Gradient bar	Barra de gradiente
-	Gradient stops	Paragens de gradiente
+	Gradient stops	Pontos de gradiente
 	Gradient…	Gradiente…
 	Grid Options	Opções da grelha
 	Grid Options…	Opções da grelha…
@@ -281,7 +281,7 @@
 	Ink to Shape	Tinta para forma
 	Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Tinta para forma: transforma linhas, retângulos, óvalos e triângulos desenhados em formas
 	Ink to Text (coming soon)	Tinta para texto (brevemente)
-	Ink to\nMath	Tinta para\nmatemática
+	Ink to\nMath	Tinta para\nequação
 	Ink to\nShape	Tinta para\nforma
 	Ink to\nText	Tinta para\ntexto
 	Insert Above	Inserir acima
@@ -320,8 +320,8 @@
 	Less Contrast	Menos contraste
 	Light/Dark appearance	Aspeto claro/escuro
 	Line Spacing	Espaçamento entre linhas
-	Line Spacing Options…	Opções de espaçamento entre linhas…
-	Lock aspect ratio	Bloquear a proporção
+	Line Spacing Options…	Opções de espaçamento…
+	Lock aspect ratio	Bloquear proporção
 	Loop continuously until 'Esc'	Repetir continuamente até 'Esc'
 	Loop forever	Repetir indefinidamente
 	Loop until Stopped	Repetir até parar
@@ -361,23 +361,23 @@
 	New\nWindow	Nova\njanela
 	No accessibility issues found. People with disabilities should not have difficulty reading this document.	Não foram encontrados problemas de acessibilidade. As pessoas com deficiência não deverão ter dificuldade em ler este documento.
 	No comments.	Sem comentários.
-	No contributor data was built into this copy.	Não foram incorporados dados de colaboradores nesta cópia.
+	No contributor data was built into this copy.	Esta cópia não inclui dados de colaboradores.
 	No differences left.	Não restam diferenças.
 	No Glow	Sem brilho
 	No icons match.	Nenhum ícone corresponde.
-	No model credits were built into this copy.	Não foram incorporados créditos de modelos nesta cópia.
+	No model credits were built into this copy.	Esta cópia não inclui créditos de modelos.
 	No notes.	Sem notas.
 	No pictures yet	Ainda sem imagens
 	No presentation is open.	Não há nenhuma apresentação aberta.
 	Not a copy of this presentation: slides are matched by position.	Não é uma cópia desta apresentação: os diapositivos são emparelhados pela posição.
-	Not saved yet	Ainda não guardada
+	Not saved yet	Ainda não guardado
 	Notes	Notas
 	Notes Master	Modelo de notas
 	Notes Page	Página de notas
 	Notes Placeholders	Marcadores de posição das notas
 	Notes\nMaster	Modelo de\nnotas
 	Nothing to print: every slide in the range is hidden.	Nada para imprimir: todos os diapositivos do intervalo estão ocultos.
-	Nudge	Deslocar
+	Nudge	Deslocar ligeiramente
 	Number of columns:	Número de colunas:
 	Number of rows:	Número de linhas:
 	Number:	Número:
@@ -412,8 +412,8 @@
 	Pick a design for this slide. Ideas are generated on your device.	Escolha um design para este diapositivo. As ideias são geradas no seu dispositivo.
 	Pick a graphic; type one item per line.	Escolha um gráfico; escreva um item por linha.
 	Picture	Imagem
-	Picture Border	Contorno da imagem
-	Picture Format	Formatar imagem
+	Picture Border	Limite da imagem
+	Picture Format	Formato da imagem
 	Picture from File…	Imagem de ficheiro…
 	Picture layout	Esquema da imagem
 	Picture source	Origem da imagem
@@ -447,7 +447,7 @@
 	Print them for your audience	Imprima-os para a sua audiência
 	Product Information	Informações do produto
 	Program:	Programa:
-	Promote	Promover nível
+	Promote	Promover
 	Put a picture in the selected node's picture placeholder	Colocar uma imagem no marcador de posição de imagem do nó selecionado
 	Quick Access Toolbar	Barra de ferramentas de acesso rápido
 	Quick Styles	Estilos rápidos
@@ -508,9 +508,9 @@
 	Right-click any ribbon button to add it.	Clique com o botão direito em qualquer botão do friso para o adicionar.
 	Right-to-Left Text Direction	Direção do texto da direita para a esquerda
 	Rotate Left	Rodar à esquerda
-	Rotate Left 90°	Rodar 90° à esquerda
+	Rotate Left 90°	Rodar 90° para a esquerda
 	Rotate Right	Rodar à direita
-	Rotate Right 90°	Rodar 90° à direita
+	Rotate Right 90°	Rodar 90° para a direita
 	Rotate with shape	Rodar com a forma
 	Save as type	Guardar como tipo
 	Scheme name	Nome do esquema
@@ -524,7 +524,7 @@
 	Search for a file	Procurar um ficheiro
 	Search for a word	Procurar uma palavra
 	Search for themes and templates	Procurar temas e modelos
-	Search icons	Procurar ícones
+	Search icons	Pesquisar ícones
 	Seconds per slide:	Segundos por diapositivo:
 	Section	Secção
 	Segment Type	Tipo de segmento
@@ -544,7 +544,7 @@
 	Several slides on each page of a PDF	Vários diapositivos em cada página de um PDF
 	Shading	Sombreamento
 	Shape Fill	Preenchimento da forma
-	Shape Format	Formatar forma
+	Shape Format	Formato da forma
 	Shape Outline	Contorno da forma
 	Shape\nStyles	Estilos de\nforma
 	Show Media Controls	Mostrar controlos de multimédia
@@ -576,15 +576,15 @@
 	Slides sized for:	Diapositivos dimensionados para:
 	Slides:	Diapositivos:
 	Small caps	Versaletes
-	SmartArt Design	Design SmartArt
+	SmartArt Design	Design do SmartArt
 	SmartArt items	Itens SmartArt
-	SmartArt Styles	Estilos SmartArt
+	SmartArt Styles	Estilos de SmartArt
 	SmartArt text	Texto SmartArt
 	Smooth Corners	Cantos suaves
 	Snap	Encaixar
 	Snap objects to grid	Encaixar objetos na grelha
 	Snap objects to other objects	Encaixar objetos noutros objetos
-	Soft Edges	Arestas suaves
+	Soft Edges	Contornos suaves
 	Spacing (in):	Espaçamento (pol.):
 	Spacing (pt):	Espaçamento (pt):
 	Spelling is checked for languages marked (dictionary).	A ortografia é verificada para as línguas assinaladas (dicionário).
@@ -654,7 +654,7 @@
 	Width: 	Largura: 
 	Window title bar	Barra de título da janela
 	With	Com
-	With:	Com:
+	With:	Por:
 	Wrap text in shape	Moldar o texto à forma
 	Wrap Text in Shape	Moldar o texto à forma
 	Your name (comments):	O seu nome (comentários):
